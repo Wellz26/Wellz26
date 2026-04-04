@@ -1,7 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=Wellington+Mukahiwa;
-Cybersecurity+%7C+iOS+Developer+%7C+Home+Lab+Builder)](https://wellingtonportfolio.vercel.app)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=39FF14&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=100&lines=Wellington+Mukahiwa;Cybersecurity+%7C+iOS+Developer+%7C+Home+Lab+Builder)](https://wellingtonportfolio.vercel.app)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-wellingtonportfolio.vercel.app-000?style=for-the-badge&logo=vercel&logoColor=white)](https://wellingtonportfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Wellington_Mukahiwa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/wellington-mukahiwa-443071304)
