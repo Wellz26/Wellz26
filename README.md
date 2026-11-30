@@ -93,21 +93,6 @@ Contributor to [**Citadel**](https://github.com/orlandos-nl/Citadel) (SSH librar
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white)
 
----
-
-## GitHub Stats
-
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=Wellz26&theme=neon&hide_border=true&include_all_commits=true&count_private=true)
-
-![](https://nirzak-streak-stats.vercel.app/?user=Wellz26&theme=neon&hide_border=true)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Wellz26&theme=neon&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
-</div>
-
----
 
 <div align="center">
 
