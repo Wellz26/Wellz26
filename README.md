@@ -107,13 +107,6 @@ Contributor to [**Citadel**](https://github.com/orlandos-nl/Citadel) (SSH librar
 
 </div>
 
-## Trophies
-
-<div align="center">
-
-![](https://github-profile-trophy.vercel.app/?username=Wellz26&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-</div>
 ---
 
 <div align="center">
