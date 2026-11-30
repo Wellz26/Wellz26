@@ -95,13 +95,6 @@ Contributor to [**Citadel**](https://github.com/orlandos-nl/Citadel) (SSH librar
 
 ---
 
-## Certifications
-
-![AWS](https://img.shields.io/badge/AWS_Cloud_Essentials-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS_IAM-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-
----
-
 ## GitHub Stats
 
 <div align="center">
@@ -121,15 +114,6 @@ Contributor to [**Citadel**](https://github.com/orlandos-nl/Citadel) (SSH librar
 ![](https://github-profile-trophy.vercel.app/?username=Wellz26&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 </div>
-
-## Activity Graph
-
-<div align="center">
-
-[![Wellington's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Wellz26&theme=react-dark&hide_border=true&area=true)](https://github.com/Wellz26)
-
-</div>
-
 ---
 
 <div align="center">
